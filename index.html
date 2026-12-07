@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <title>Mecânica</title>
+  </head>
+  <style>
+    body {
+      background-color: rgb(3, 3, 5);
+      font-family: Arial, Helvetica, sans-serif;
+      color: beige;
+    }
+
+    pre {
+      color: hotpink;
+      font-size: 14pt;
+    }
+  </style>
+  <body>
+    <h1>Guia do programa em C</h1>
+    <hr />
+    <h2>Compra de peças mecânicas</h2>
+    <p>
+      Uma empresa produz três tipos de peças mecânicas: parafusos, porcas e
+      arruelas. Têm-se os preços Unitários de cada tipo de peça e sabe-se que
+      sobre estes preços incidem descontos de 10% para porcas, 20% para
+      parafusos e 30% para arruelas. Escreva um algoritmo que calcule o valor
+      total da compra de um cliente. Deve ser mostrado o nome do cliente. O
+      número de cada tipo de peça que o mesmo comprou, o total de desconto e o
+      total a pagar pela compra.
+    </p>
+    <h3>Pocíveis variaveis</h3>
+    <p>
+      Peças mecânicas: parafuso, porca e aruela, desconto, vtotal, cliente,
+      contador, tdesconto.
+    </p>
+    <h3>Estrutura da linguagem C</h3>
+    <pre><code>
+        include &lt;stdio.h&gt;
+        include &lt;stdlib.h&gt; 
+        include &lt;string.h&gt;
+        include &lt;locale.h&gt;
+
+        int main() {
+        setlocale(LC_ALL, "portuguese");
+
+            return 0;
+        }
+    </code></pre>
+    <h3>Declaração de váriaveis</h3>
+    <pre><code>
+        char cliente[50];
+        char material[50];
+        int deconto;
+        int total;
+        int dtotal;
+        int Upa;
+        int Up;
+        int Ua;
+        int contador = 0;
+    </code></pre>
+    <h3>Inicio do programa</h3>
+    <pre><code>
+        printf("\nMaterias mecânicos\n");
+        printf("1.Parafuso\n2.Porcas\n3.Aruela\n");
+
+        printf("Nome: ");
+        fgets(cliente,sizeof(cliente),stdin);
+        cliente[strcspn(cliente,"\n")] = '\0';
+        printf("Nome do material: ");
+        fgets(material,sizeof(material),stdin);
+        material[strcspn(material,"\n")] = '\0';
+        printf("Obs do programa: apenas informe o nome do material e nada mais\n");
+        </code></pre>
+    <h3>Condição do programa mecanico</h3>
+    <pre><code>
+            if(strcmp(material,"parafuso") == 0) {
+
+                printf("Unidade: ");
+                scanf("%d",&Upa);
+                if(Upa &lt; 0) {
+                    printf("Unidade invalida\n");
+                    return 0;
+                }
+                
+                printf(" O parafuso tem 20%% de desconto\n");
+                
+            }else if(strcmp(material,"porca") == 0) {
+
+                printf("Unidade: ");
+                scanf("%d",&Up);
+                if(Up &lt; 0) {
+                    printf("Unidade invalida\n");
+                    return 0;
+                }
+                printf(" A porca tem 10%% de desconto\n");
+                
+            }
+            else if(strcmp(material,"aruela") == 0) {
+                printf("Unidade: ");
+                scanf("%d",&Ua);
+                if(Ua &lt; 0) {
+                    printf("Unidade invalida\n");
+                    return 0;
+                }
+                printf("A aruela tem 30%% de desconto\n");
+            }
+            else {
+                printf("Lamentamos mais não temos este material, ou deve ser um erro do program\n");
+            }
+        </code></pre>
+    <h3>Calculo do programa</h3>
+    <pre><code>
+
+        </code></pre>
+    total =
+  </body>
+</html>
